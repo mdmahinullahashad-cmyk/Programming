@@ -1,4 +1,5 @@
 #break keyword
+#Break : Used to terminate the loop when encontered.
 #print kora break
 for i in range(10):
     print(i)

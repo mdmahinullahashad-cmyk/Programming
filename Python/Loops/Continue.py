@@ -1,4 +1,6 @@
 #Continue Statement
+#Continue : Terminates execution in the current iteration & continues execution
+#of the loop with the next iteration.
 for i in range(10):
     if i == 5:
         continue
