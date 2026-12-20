@@ -36,7 +36,4 @@ print(int(weight))
 new_weight=int(weight)
 new_newweight=float(new_weight)
 print(type(weight)) 
-print(type(new_newweight))   
-    
-    
-    
+print(type(new_newweight))       
