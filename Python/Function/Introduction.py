@@ -1,5 +1,10 @@
 #Introduction to Function
 #What is function
+'''Block of statements that perform a specific task.
+def func_name(param1,param2...):--->Function Definition
+     some work 
+     return value
+func_name(arg1,arg2...) --->Function call''' 
 #Types of function
 #Defining a function
 #Function calling
