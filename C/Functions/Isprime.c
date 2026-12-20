@@ -1,0 +1,23 @@
+#include<stdio.h>
+int Isprime(int n){
+    int i;
+    for(i=2;i<=n-1;i++){
+        if(n%i==0){
+            printf("Not prime number\n");
+            break;
+        }
+        else{
+            printf("Prime number\n");
+            break;
+        }
+    }
+}
+int main(){
+    int n;
+    scanf("%d",&n);
+    Isprime(n);
+    return 0;
+}
+        
+
+

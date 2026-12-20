@@ -1,0 +1,1 @@
+{"name":"Local: ArrayReversal","url":"e:\\C programming\\Final Contest\\ArrayReversal.c","tests":[{"id":1795413769630,"input":"6\n16 13 7 2 1 12","output":"12 1 2 7 13 16"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\C programming\\Final Contest\\ArrayReversal.c","group":"local","local":true}

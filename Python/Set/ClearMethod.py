@@ -1,0 +1,10 @@
+#set.clear() -->Empties the set
+collection = set()
+collection.add(1)
+collection.add(2)
+collection.add(2)
+collection.add("Mahin loves Tanha Islam")
+collection.add((1,2,3,4))
+collection.clear()
+print(len(collection))
+print(collection)

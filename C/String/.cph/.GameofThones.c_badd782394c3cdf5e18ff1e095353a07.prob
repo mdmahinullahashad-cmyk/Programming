@@ -1,0 +1,1 @@
+{"name":"Local: GameofThones","url":"e:\\C programming\\String\\GameofThones.c","tests":[{"id":1794360677692,"input":"aaabbbb","output":"YES"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\C programming\\String\\GameofThones.c","group":"local","local":true}
