@@ -29,3 +29,5 @@ print("From Start:",text[:4])
 print("Last 5 characters:",text[-5:])
 #Skip Text
 print("Skip Text:",text[0:13:2])
+#Reversing
+print("Reversing:",text[::-1])
