@@ -15,4 +15,16 @@ data = f.read()   f.close()
 'a'=Open for writing,appending to the end of the file if it exists
 'b'=binary mode
 't'=text mode(default)
-'+'=Open a disk file for updating(reading and writing)'''
+'+'=Open a disk file for updating(reading and writing)
+With Syntax
+with open("demo.txt","a") as f:
+data = f.read()'''
+with open("demo.txt","r") as f:
+    data = f.read()
+    print(data)
+'''Deleting a file 
+Using the os module 
+Module (like a code library)is a file written by another programmer that generally
+has a functions we can use.
+import os
+os.remove(filename)'''
