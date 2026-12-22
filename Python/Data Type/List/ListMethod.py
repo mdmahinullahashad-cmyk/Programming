@@ -57,6 +57,38 @@ j.sort()
 j.sort(reverse=True) # sort descending order
 j.sort(reverse=False) # sort ascending order
 print(j)
+fruits = ["Banana","Apple","Mango"]
+print(sorted(fruits))
 #max() Calculate maximum of all the elements of list
+print("Max Min & Sum of J")
 print(max(j))
 print(min(j))
+print(sum(j))
+print(min(j),max(j),sum(j))
+mylist = [1,2,1,3,1]
+print(mylist.count(1))
+print(mylist.index(2)) #Value er index number ber kora
+#Extend 
+a = [1,2]
+b = [3,4]
+a.extend(b)
+print(a)
+#Number Function
+print("Number Function")
+print(round(3.678,2))
+print(abs(-50))
+print(pow(3,4))
+print(divmod(10,3))
+print(sum([5,5,5],5))
+#Practical Examples
+products = ["mobile","Laptop","Tablet"]
+clean = [p.strip().title() for p in products]
+clean.sort()
+print(clean)
+emails = ["mahinmiah805@gmail.com","rabiya@yahoo.com"]
+domains = [mail[mail.find("@")+1:] for mail in emails]
+print(domains)
+mobiles = ["01614339187","01618644649","01812148080","01319920579"]
+valid = [m for m in mobiles if m.isdigit() and len(m)==11]
+print(valid)
+print("Thank You🥰")

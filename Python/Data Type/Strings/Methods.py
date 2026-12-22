@@ -40,6 +40,14 @@ e = r.replace('a','o',1)
 print(e)
 #count()
 print(m.count('h'))
+#.endswith()
+print("hello.py".endswith(".py"))
+#.startswith()
+print("Sales_Report.csv".startswith("Sales"))
+#Next line
+print("Line1\nLine2\nLine3")
+#.splitlines() -->Line ka list akara prokash kora
+print("Line1\nLine2\nLine3".splitlines())
 #isdigit()
 o = '19'
 print(o.isdigit())
