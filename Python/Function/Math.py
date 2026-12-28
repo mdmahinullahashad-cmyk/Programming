@@ -1,0 +1,8 @@
+a = min(10,20,30,40,50)
+b = max(50,60,70,80,90,100)
+c = abs(-110)
+x = pow(4,3)
+print(a)
+print(b)
+print(c)
+print(x)

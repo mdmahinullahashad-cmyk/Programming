@@ -1,0 +1,7 @@
+#Matrix in Python
+matrix = [
+    [1,2,3,4,5,6],
+    [9,10,5,6,9,8]
+]
+print(matrix)
+print(matrix[0][1])
