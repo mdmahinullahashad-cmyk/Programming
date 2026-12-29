@@ -1,4 +1,4 @@
-from tkinker import *
+from tkinter import *
 clock = Tk()
 click.title('   ****Digital Clock****')
 clock.geometry('1000x500')
