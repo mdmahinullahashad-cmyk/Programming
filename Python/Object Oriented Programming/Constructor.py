@@ -14,6 +14,7 @@ class Student:
     name = "Mahin"
     def __init__(self,fullname):
         self.name = fullname
+        print(self)
         print("adding new student in Database..")
 s1 = Student("Ashik") 
 print(s1.name)
