@@ -23,9 +23,7 @@ public class IfElseLedder {
         else if(mark > 80 ){
             System.out.println("A");
         }
-        else if(mark > 70 ){
-            System.out.println("B");
-        }
+    }
         else {
             System.out.println("Fail");
         }
@@ -42,4 +40,3 @@ public class IfElseLedder {
             System.out.println("Negative Number");
         }
     }
-}
